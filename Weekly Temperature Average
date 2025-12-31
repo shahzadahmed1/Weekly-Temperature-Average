@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    float temps[7], sum=0;
+    int i;
+
+    for(i=0;i<7;i++){
+        printf("Enter temperature for day %d: ", i+1);
+        scanf("%f", &temps[i]);
+        sum += temps[i];
+    }
+
+    printf("Average temperature: %.2f\n", sum/7);
+    return 0;
+}
